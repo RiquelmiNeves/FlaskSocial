@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+
+{% block body_class %}page-apresentacao{% endblock %}
+
+{% block title %}Apresentação - Social Media{% endblock %}
+
+{% block content %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/indexapresentacao.css') }}">
+<div class="apresentacao-container">
+    <div class="apresentacao-conteudo">
+        <img src="{{ url_for('static', filename='imgs/logo.png') }}" alt="Logo Social Media" class="apresentacao-logo">
+        
+        <h1>Quem Somos Nós? 🚀</h1>
+        
+        <p class="apresentacao-descricao">
+            Somos a sua nova plataforma de conexão, dedicada a simplificar a maneira como você interage com o mundo digital. 
+            Nossa missão é criar um espaço seguro e vibrante onde ideias florescem, amizades se fortalecem e a informação é acessível. 
+            Descubra novas perspectivas, compartilhe seus momentos e faça parte de uma comunidade global.
+        </p>
+
+        <a href="/" class="botao-comecar">
+            Começar Agora!
+        </a>
+    </div>
+</div>
+{% endblock %}

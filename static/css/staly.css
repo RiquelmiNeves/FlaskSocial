@@ -1,0 +1,187 @@
+/* =========================================== */
+/* STYLES.CSS - Estilo "GitHub Dark Mode" (Completo e Finalizado) */
+/* =========================================== */
+
+/* RESET BÁSICO */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    /* Fundo Escuro Sólido */
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    line-height: 1.5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #0d1117; /* Fundo Escuro Principal (Quase Preto) */
+    color: #c9d1d9; /* Cor de texto claro (para contraste) */
+}
+
+/* HEADER FIXO - Cor Sólida Escura com Borda Sutil */
+header {
+    background-image: none;
+    background-color: #161b22; /* Cor escura do cabeçalho */
+    width: 100%;
+    padding: 10px 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1001;
+    
+    /* Linha sutil na borda inferior */
+    border-bottom: 1px solid #30363d; 
+    box-shadow: none;
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; /* Padrão: Alinha à esquerda (com o hamburger) */
+}
+
+/* LOGO E HAMBURGER */
+.header-logo {
+    display: flex;
+    align-items: center;
+}
+
+.header-logo img {
+    height: 32px;
+    width: auto;
+    filter: invert(100%);
+}
+
+/* HAMBURGER */
+.hamburger {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    cursor: pointer;
+    width: 24px;
+    height: 18px;
+    margin-right: 15px;
+    padding: 0;
+    border: none;
+    background-color: transparent;
+    z-index: 1002;
+    transition: all 0.2s ease-in-out;
+    align-items: center;
+}
+
+.hamburger:hover {
+    opacity: 0.7;
+}
+
+.hamburger span {
+    display: block;
+    width: 100%;
+    height: 2px;
+    background: #ffffff; /* Linhas Brancas */
+    margin: 0;
+    border-radius: 1px;
+    transition: all 0.3s ease-in-out;
+}
+
+/* TRANSFORMA HAMBURGER EM X */
+.hamburger.open span:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+}
+
+.hamburger.open span:nth-child(2) {
+    opacity: 0;
+}
+
+.hamburger.open span:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -5px);
+}
+
+/* BARRA LATERAL (SIDEBAR) */
+.sidebar {
+    position: fixed;
+    top: 52px; 
+    bottom: 0; 
+    left: -250px; 
+    width: 250px;
+    
+    background-color: #0d1117; 
+    
+    /* Borda para separação */
+    border-right: 1px solid #30363d; 
+    
+    padding-top: 0;
+    display: flex;
+    flex-direction: column;
+    transition: left 0.3s ease;
+    z-index: 1000;
+    overflow-y: auto;
+}
+
+.sidebar a {
+    color: #c9d1d9; 
+    padding: 10px 15px;
+    font-weight: normal;
+    text-decoration: none;
+    border-bottom: none;
+    border-left: 3px solid transparent; 
+}
+
+.sidebar a:hover {
+    background-color: #161b22; 
+    color: #58a6ff; 
+}
+
+.sidebar a.active {
+    background-color: #161b22;
+    border-left: 3px solid #f9826c; 
+    font-weight: 600;
+}
+
+.sidebar.active {
+    left: 0;
+}
+
+/* CONTEÚDO PRINCIPAL */
+main {
+    flex: 1;
+    padding: 62px 20px 20px 20px; 
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px 0;
+    background-color: #0d1117; 
+    color: #586069; 
+    border-top: 1px solid #30363d; 
+}
+
+/* =========================================== */
+/* REGRAS DE OCULTAÇÃO E CENTRALIZAÇÃO (page-apresentacao) */
+/* =========================================== */
+
+/* 1. Oculta o botão Hamburger */
+.page-apresentacao .hamburger {
+    display: none !important; 
+}
+
+/* 2. Oculta e desativa a Sidebar */
+.page-apresentacao .sidebar {
+    left: -250px !important; 
+    visibility: hidden !important; 
+}
+
+/* 3. Centraliza a logo no header */
+.page-apresentacao .header-container {
+    justify-content: center; 
+}
+
+/* 4. Garante que o container da logo não interfira na centralização */
+.page-apresentacao .header-logo {
+    margin: 0;
+    padding: 0;
+}

@@ -1,0 +1,101 @@
+/* Estilização específica para a página de Apresentação (Tema Escuro) */
+
+.apresentacao-container {
+    /* 1. Posicionamento */
+    position: absolute;
+    top: 70px;    /* Mantendo a altura do seu Header */
+    left: 0;
+    right: 0;
+    bottom: 56px; /* Mantendo a altura do seu Footer */
+
+    /* 2. Propriedades de Fundo */
+    width: 100vw; 
+    
+    /* NOVO BACKGROUND ESCURO: Fundo Sólido (ou gradiente sutil escuro, se preferir) */
+    background-color: #0d1117; 
+    
+    /* Se quiser um gradiente sutil escuro, use esta linha:
+    background-image: linear-gradient(to bottom, #0d1117, #161b22);
+    */
+    
+    /* 3. Centralização do Conteúdo Interno */
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+    text-align: center;
+    overflow-y: auto; 
+    
+    z-index: 1; 
+}
+
+/* Centraliza o container de conteúdo interno (o cartão de apresentação) */
+.apresentacao-conteudo {
+    max-width: 600px;
+    padding: 40px; 
+    
+    /* Fundo do Painel (Cor do Header do Dark Mode para criar contraste) */
+    background-color: #161b22; 
+    
+    /* Borda sutil para dar o toque "GitHub" e não misturar */
+    border: 1px solid #30363d;
+    
+    border-radius: 12px;
+    /* Sombra interna para dar profundidade (opcional no dark mode) */
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4); 
+    
+    z-index: 2; 
+}
+
+/* Estilos de elementos de Texto (Cor Clara) */
+.apresentacao-logo {
+    max-height: 100px;
+    margin-bottom: 25px;
+    transition: transform 0.3s ease;
+    
+    /* Inverte a cor da logo para garantir que ela seja clara no fundo escuro */
+    filter: invert(100%); 
+}
+
+.apresentacao-conteudo h1 {
+    color: #c9d1d9; /* Texto claro */
+    margin-bottom: 15px;
+    font-size: 2.5em; 
+    font-weight: 700;
+}
+
+.apresentacao-descricao {
+    color: #8b949e; /* Cinza suave para texto secundário (estilo GitHub) */
+    font-size: 1.1em;
+    margin-bottom: 35px;
+    line-height: 1.6; 
+}
+
+/* Botão (Cor de Destaque) */
+.botao-comecar {
+    display: inline-block;
+    
+    /* Cor de destaque (Azul primário do GitHub, por exemplo) */
+    background-color: #238636; /* Verde do botão "New" do GitHub */
+    color: #ffffff; /* Texto branco */
+    
+    padding: 14px 30px; 
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px; 
+    font-size: 1.2em;
+    
+    transition: background-color 0.3s ease, transform 0.1s ease;
+    border: none;
+    cursor: pointer;
+    letter-spacing: 0.5px;
+}
+
+.botao-comecar:hover {
+    background-color: #2ea043; /* Verde um pouco mais claro no hover */
+    transform: translateY(-1px); 
+    box-shadow: 0 4px 10px rgba(46, 160, 67, 0.3); /* Sombra verde sutil */
+}
+
+.botao-comecar:active {
+    transform: translateY(0);
+}
